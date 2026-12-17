@@ -1,0 +1,73 @@
+[
+  {
+    "video": "img/ernesto-restaurante.mp4",
+    "poster": "img/ernesto-restaurante.webp",
+    "alt": "Vídeo institucional do Ernesto's Restaurante: drinks e bar",
+    "tag": "Vídeo · Ernesto's Restaurante",
+    "wide": true
+  },
+  {
+    "src": "img/ensaio-igreja.webp",
+    "alt": "Ensaio de moça de vestido branco sorrindo em frente ao altar",
+    "tag": "Ensaio",
+    "tall": true,
+    "w": 900,
+    "h": 1350
+  },
+  {
+    "src": "img/casamento-beijo.webp",
+    "alt": "Casal de noivos se beijando no altar, em preto e branco",
+    "tag": "Casamento",
+    "w": 1400,
+    "h": 953,
+    "pos": "50% 22%",
+    "wide": true
+  },
+  {
+    "reel": "https://www.instagram.com/reel/DcE5KhsvH1k/",
+    "src": "img/reel-maria-bonita.webp",
+    "alt": "Reel da Lanchonete Maria Bonita",
+    "tag": "Reel · Maria Bonita",
+    "tall": true,
+    "w": 720,
+    "h": 1280
+  },
+  {
+    "video": "img/ernesto-noite.mp4",
+    "poster": "img/ernesto-noite.webp",
+    "alt": "Vídeo da noite no Ernesto's: música ao vivo, drinks e clientes",
+    "tag": "Vídeo · Ernesto's à noite",
+    "tall": true
+  },
+  {
+    "src": "img/aniversario.webp",
+    "alt": "Aniversariante sorrindo e apontando para o painel colorido da festa",
+    "tag": "Aniversário",
+    "w": 900,
+    "h": 1352
+  },
+  {
+    "src": "img/produto-coxinhae.webp",
+    "alt": "Fotos de produto: copos de coxinhas da Coxinhaê",
+    "tag": "Empresas · Coxinhaê",
+    "w": 900,
+    "h": 1257
+  },
+  {
+    "reel": "https://www.instagram.com/p/Daslzt0uJsM/",
+    "src": "img/reel-papo-pizza.webp",
+    "alt": "Reel do Papo Pizza com o salão cheio",
+    "tag": "Reel · Papo Pizza",
+    "w": 450,
+    "h": 800
+  },
+  {
+    "src": "img/drink-bar.webp",
+    "alt": "Drink sendo finalizado com glitter dourado e laranja desidratada",
+    "tag": "Empresas",
+    "w": 900,
+    "h": 755,
+    "pos": "50% 40%",
+    "wide": true
+  }
+]

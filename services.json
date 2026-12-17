@@ -1,0 +1,50 @@
+[
+  {
+    "id": "empresas",
+    "nome": "Empresas e marketing",
+    "descricao": "Reels, fotos de produto e vídeos institucionais para o Instagram do seu negócio. A gente pensa a ideia, grava e entrega editado.",
+    "icone": "briefcase",
+    "preco": "",
+    "foto": "img/produto-coxinhae.webp"
+  },
+  {
+    "id": "casamentos",
+    "nome": "Casamentos",
+    "descricao": "Foto e vídeo do making of à festa, com um filme do dia que dá vontade de assistir de novo.",
+    "icone": "rings",
+    "preco": "",
+    "foto": "img/casamento-beijo.webp"
+  },
+  {
+    "id": "eventos",
+    "nome": "Eventos",
+    "descricao": "Formaturas, aniversários, inaugurações e confraternizações, cobertos do começo ao fim.",
+    "icone": "party",
+    "preco": "",
+    "foto": "img/aniversario.webp"
+  },
+  {
+    "id": "ensaios",
+    "nome": "Ensaios",
+    "descricao": "Ensaios fotográficos ao ar livre, em locações especiais ou no estúdio.",
+    "icone": "leaf",
+    "preco": "",
+    "foto": "img/ensaio-igreja.webp"
+  },
+  {
+    "id": "estudio",
+    "nome": "Estúdio",
+    "descricao": "Fotos em estúdio com luz controlada, para retratos, produtos e conteúdo.",
+    "icone": "camera",
+    "preco": "",
+    "foto": ""
+  },
+  {
+    "id": "drone",
+    "nome": "Imagens com drone",
+    "descricao": "Tomadas aéreas para eventos, empresas, imóveis e vídeos de cidade.",
+    "icone": "drone",
+    "preco": "",
+    "foto": ""
+  }
+]
