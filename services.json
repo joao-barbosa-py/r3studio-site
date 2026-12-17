@@ -5,7 +5,7 @@
     "descricao": "Reels, fotos de produto e vídeos institucionais para o Instagram do seu negócio. A gente pensa a ideia, grava e entrega editado.",
     "icone": "briefcase",
     "preco": "",
-    "foto": "img/produto-coxinhae.webp"
+    "foto": "produto-coxinhae.webp"
   },
   {
     "id": "casamentos",
@@ -13,7 +13,7 @@
     "descricao": "Foto e vídeo do making of à festa, com um filme do dia que dá vontade de assistir de novo.",
     "icone": "rings",
     "preco": "",
-    "foto": "img/casamento-beijo.webp"
+    "foto": "casamento-beijo.webp"
   },
   {
     "id": "eventos",
@@ -21,7 +21,7 @@
     "descricao": "Formaturas, aniversários, inaugurações e confraternizações, cobertos do começo ao fim.",
     "icone": "party",
     "preco": "",
-    "foto": "img/aniversario.webp"
+    "foto": "aniversario.webp"
   },
   {
     "id": "ensaios",
@@ -29,7 +29,7 @@
     "descricao": "Ensaios fotográficos ao ar livre, em locações especiais ou no estúdio.",
     "icone": "leaf",
     "preco": "",
-    "foto": "img/ensaio-igreja.webp"
+    "foto": "ensaio-igreja.webp"
   },
   {
     "id": "estudio",
